@@ -1,0 +1,1 @@
+console.log("Privacidade é Normal.")
